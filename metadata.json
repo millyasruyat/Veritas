@@ -1,0 +1,5 @@
+{
+  "name": "Veritas - Plagiarism Detector",
+  "description": "An advanced AI-powered plagiarism detection tool using Gemini 2.5 Flash and Google Search Grounding to analyze text for originality and source matching.",
+  "requestFramePermissions": []
+}
